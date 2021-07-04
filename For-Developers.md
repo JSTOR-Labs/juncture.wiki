@@ -43,5 +43,11 @@ Browser extensions are also available which activate a Gitpod environment with a
 After Juncture repository (or forked a copy) is launched in Gitpod two browser windows are created, one with the VSC editor and another with the rendered site.  Changes performed in the VSC editor can be seen in the web site browser window after refreshing.
 
 ## Creating New Components
-TODO
+
+Juncture includes a rich set of components that may satisfy most needs "out of the box".  In cases where custom features are needed new components may be added to provide the desired functionality.  Juncture components are implemented as [Vue.js](https://vuejs.org/) [Single File Components](https://vuejs.org/v2/guide/single-file-components.html) which include component markup (HTML), code (javascript), and styling (CSS) in a single self-contained file.
+
+Data is passed to Juncture components using Vue.js component [props](https://vuejs.org/v2/guide/components-props.html).  The `props` values available to components include:
+
+- **prop1** - something about prop1...
+- **prop2** - something about prop2...
 
