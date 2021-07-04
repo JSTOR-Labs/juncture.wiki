@@ -10,5 +10,5 @@
 - [Software updates](software-updates)
 
 **[For developers](juncture-for-developers)**
-- [Setting up a local environment](for-developers#Setting-up-a-local-development-environment)
-- [Using Gitpod](for-developers#Using-Gitpod-for-Development)
+- [Setting up a local environment](juncture-for-developers#Setting-up-a-local-development-environment)
+- [Using Gitpod](juncture-for-developers#Using-Gitpod-for-Development)
