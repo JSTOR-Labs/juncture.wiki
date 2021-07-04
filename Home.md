@@ -1,3 +1,4 @@
 # Juncture User Guide
 
-- [For Developers](for-developers)
+The Juncture User Guide includes sections informatio
+- [For Developers](juncture-for-developers)
