@@ -1,5 +1,3 @@
-# Quick Start
-
 This is a quick start guide for folks that are anxious to get started.
 
 ## Sign in to Github
