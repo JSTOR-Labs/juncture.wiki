@@ -9,5 +9,5 @@
 - [Software updates](software-updates)
 
 ## For Developers
-- [Setting up a local environment](setting-up-a-local-dev-environment)
+- [Setting up a local environment](Setting-up-a-local-development-environment)
 - [Using Gitpod](Using-Gitpod-for-Development)
