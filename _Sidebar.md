@@ -10,4 +10,4 @@
 
 ## For Developers
 - [Setting up a local environment](setting-up-a-local-dev-environment)
-- [Using Gitpod](using-gitpod)
+- [Using Gitpod](Using-Gitpod-for-Development)
