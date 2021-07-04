@@ -52,6 +52,8 @@ The default components included with Juncture are located in the [/components](h
 
 Components found in the `/custom/components` folder take precedence over Juncture default components allowing custom versions of an existing default component to be used.  As an example, if a customized version of the Juncture `Header` component was needed a `Header.vue` component found in the `/custom/components` would override the the default `Header` component.
 
+Component communication with the Juncture framework is accomplish using Vue.js [props](https://vuejs.org/v2/guide/components-props.html) and [events](https://vuejs.org/v2/guide/components-custom-events.html).
+
 ### Component props
 
 Data is passed to Juncture components using Vue.js component [props](https://vuejs.org/v2/guide/components-props.html).  The `props` values available to components include:
