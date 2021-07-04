@@ -1,1 +1,1 @@
-Custom footer [TODO]
+**[Juncture](https://juncture-digital.org)**, brought to you by the [JSTOR Labs](https://labs.jstor.org) team
