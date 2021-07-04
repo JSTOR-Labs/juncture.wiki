@@ -6,5 +6,5 @@ TODO
 ## Add a Visual Essay
 TODO
 
-## Adding a Custom Page
+## Add a Custom Page
 TODO
