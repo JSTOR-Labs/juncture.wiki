@@ -13,6 +13,12 @@ Simple changes can often be performed directly from the Github website using the
 
 ### Using Gitpod
 
+[Gitpod](https://gitpod.io) is a web service that provides pre-built development environments that are used from a browser.  A free "open source" option is provided which may suffice for some users.
+
+The Gitpod development environment includes the [Visual Studio Code](https://code.visualstudio.com/) editor and a Linux command line interface.
+
+The Juncture Github project is includes a simple [Gitpod configuration file](https://github.com/JSTOR-Labs/juncture/blob/main/.gitpod.yml) providing a one step activation of a development environment.
+
 ## Creating New Components
 TODO
 
