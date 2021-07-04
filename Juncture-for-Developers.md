@@ -68,3 +68,40 @@ Data is passed to Juncture components using Vue.js component [props](https://vue
 Components are able to emit events to be handled by the Juncture core.  These events include:
 
 - **event1** - something about event1...
+
+### An example component
+
+```html
+<template>
+  <div v-html="viewerLabel" :style="containerStyle">
+  </div>
+</template>
+
+<script>
+
+  module.exports = {
+    props: {
+      items: { type: Array, default: () => ([]) },
+      viewerIsActive: Boolean
+    },
+    data: () => ({
+      viewerLabel: 'Custom Component',
+      viewerIcon: 'fas fa-code',
+      dependencies: []
+    }),
+    computed: {
+      containerStyle() { return { height: this.viewerIsActive ? '100%' : '0' } }
+    },
+    mounted() { this.loadDependencies(this.dependencies, 0, this.init) },
+    methods: {
+      init() {
+        console.log(`${this.$options.name}.mounted`)
+      }
+    }
+  }
+
+</script>
+
+<style>
+</style>
+```
