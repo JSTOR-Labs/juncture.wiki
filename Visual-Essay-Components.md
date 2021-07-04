@@ -49,32 +49,32 @@ Below are some examples of the `zoomto` action for a `click` event:
 
 This will zoom to the specified region (of the first image if there are multiple images).
 ```html 
-	<span data-click-image-zoomto="100,100,1000,1000">Foo Text</span>
+<span data-click-image-zoomto="100,100,1000,1000">Foo Text</span>
 ```
 
 This will display the image with the `ref` attribute equal to `3`.
 ```html
-	<span data-click-image-zoomto="3">Foo Text</span>
+<span data-click-image-zoomto="3">Foo Text</span>
 ```
 
 This will zoom to the specified region in the image with the `ref` attribute equal to `2`.
 ```html 
-	<span data-click-image-zoomto="2|100,100,1000,1000">Foo Text</span>
+<span data-click-image-zoomto="2|100,100,1000,1000">Foo Text</span>
 ```
 
 This will display the next image in the viewer, if there are multiple images.
 ```html 
-	<span data-click-image-zoomto="next">Foo Text</span>
+<span data-click-image-zoomto="next">Foo Text</span>
 ```
 
 ## Usage examples
 ```html
 <param ve-image
-	title="Image comparison of the canopy of a dragon tree (_Dracaena draco_) with a classical Greek depiction of the dragon Ladon."
-	url="https://free.iiifhosting.com/iiif/7e103f8b67bc1ce1be0a738a6a34265de93fe18ad5978f48c076da1da1fbf636/info.json"
-	curtain="true"
-	fit="contain"
-       	ref="1" >
+       title="Image comparison of the canopy of a dragon tree (_Dracaena draco_) with a classical Greek depiction of the dragon Ladon."
+       url="https://free.iiifhosting.com/iiif/7e103f8b67bc1ce1be0a738a6a34265de93fe18ad5978f48c076da1da1fbf636/info.json"
+       curtain="true"
+       fit="contain"
+       ref="1" >
 ```
 
 ## Map
