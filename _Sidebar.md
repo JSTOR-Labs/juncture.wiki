@@ -16,4 +16,6 @@
 - [Creating new components](juncture-for-developers#Creating-New-Components)
 
 **[Key technologies and tools](key-technologies-and-tools)**
-- [International Image Interoperability Framework](International-Image-Interoperability-Framework)
+- [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
+- [Linked Open Data (LOD)](Linked-Open-Data)
+
