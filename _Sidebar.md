@@ -12,3 +12,4 @@
 **[For developers](juncture-for-developers)**
 - [Setting up a local environment](juncture-for-developers#Setting-up-a-local-development-environment)
 - [Using Gitpod](juncture-for-developers#Using-Gitpod)
+- [Creating new components](juncture-for-developers#Creating-New-Components)
