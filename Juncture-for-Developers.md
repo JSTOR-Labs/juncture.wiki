@@ -46,6 +46,12 @@ After Juncture repository (or forked a copy) is launched in Gitpod two browser w
 
 Juncture includes a rich set of components that may satisfy most needs "out of the box".  In cases where custom features are needed new components may be added to provide the desired functionality.  Juncture components are implemented as [Vue.js](https://vuejs.org/) [Single File Components](https://vuejs.org/v2/guide/single-file-components.html) which include component markup (HTML), code (javascript), and styling (CSS) in a single self-contained file.
 
+Juncture component files (and Vue.js components, more generally) are named with the component name (using [camel case](https://en.wikipedia.org/wiki/Camel_case)) and the `.vue` file extension, for example `MyNewComponent.vue`.
+
+The default components included with Juncture are located in the [/components](https://github.com/JSTOR-Labs/juncture/tree/main/components) folder at the root of the Juncture repository.  New components may be added to the `/components` folder in a forked repository if the component name does not conflict with an existing Juncture component.  However, since new components may be added to the Juncture core creating the potential for a future name collision this approach is not recommended.  Rather, it is recommended that new components be added in a new `/custom/components` folder in a forked repository.  
+
+Components found in the `/custom/components` folder take precedence over Juncture default components allowing custom versions of an existing default component to be used.  As an example, if a customized version of the Juncture `Header` component was needed a `Header.vue` component found in the `/custom/components` would override the the default `Header` component.
+
 Data is passed to Juncture components using Vue.js component [props](https://vuejs.org/v2/guide/components-props.html).  The `props` values available to components include:
 
 - **prop1** - something about prop1...
