@@ -1,8 +1,8 @@
 # User guide
 
 **[Adding content](adding-content)**
-- [Add  page](add-a-page)
-- [Add a visual essay](add-a-visual-essay)
+- [Add  page](adding-content#add-a-default-page)
+- [Add a visual essay](adding-content#add-a-visual-essay)
 
 **[Juncture site admin](juncture-site-admin)**
 - [Create a Juncture site](create-a-juncture-site)
