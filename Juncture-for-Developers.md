@@ -105,3 +105,7 @@ Components are able to emit events to be handled by the Juncture core.  These ev
 <style>
 </style>
 ```
+
+### Dependency injection
+
+TODO
