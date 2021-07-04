@@ -7,8 +7,8 @@
 - [Add a custom page](adding-content#add-a-custom-page)
 
 **[Juncture site admin](juncture-site-admin)**
-- [Create a Juncture site](create-a-juncture-site)
-- [Software updates](software-updates)
+- [Create a Juncture site](juncture-site-admin#create-a-juncture-site)
+- [Software updates](juncture-site-admin#software-updates)
 
 **[For developers](juncture-for-developers)**
 - [Setting up a local environment](juncture-for-developers#Setting-up-a-local-development-environment)
