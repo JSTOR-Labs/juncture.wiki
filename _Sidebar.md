@@ -9,6 +9,6 @@
 - [Create a Juncture site](create-a-juncture-site)
 - [Software updates](software-updates)
 
-**[For developers](for-developers)**
+**[For developers](juncture-for-developers)**
 - [Setting up a local environment](for-developers#Setting-up-a-local-development-environment)
 - [Using Gitpod](for-developers#Using-Gitpod-for-Development)
