@@ -1,5 +1,6 @@
 [:information_source: Juncture User Guide](user-guide)
-----
+
+***
 
 This is a quick start guide for those that are anxious to get started.
 
