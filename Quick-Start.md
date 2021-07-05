@@ -1,4 +1,4 @@
-[:top: User Guide Home](user-guide)
+[:sunny: User Guide Home](user-guide)
 
 This is a quick start guide for those that are anxious to get started.
 
