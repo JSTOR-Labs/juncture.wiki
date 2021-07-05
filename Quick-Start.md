@@ -1,6 +1,8 @@
-This is a quick start guide for those that are anxious to get started.  A more detai
+This is a quick start guide for those that are anxious to get started.
 
 ## 1. Sign in to Github
+
+A [Github](https://github.com) account is needed to create a Visual Essay.  If you don't have a Github account yet one can be created from the [Join Github](https://github.com/signup) page.
 
 ## 2. Create a Github file with sample Visual Essay text
 
