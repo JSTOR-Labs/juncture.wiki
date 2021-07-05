@@ -1,7 +1,3 @@
-[:information_source: User Guide](user-guide)
-
-***
-
 # Visual Essay Quick Start
 
 This is a quick start guide for those that are anxious to get started.
