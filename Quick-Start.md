@@ -4,11 +4,11 @@
 
 This is a quick start guide for those that are anxious to get started.
 
-## 1. Sign in to Github
+1. Sign in to Github
 
 A [Github](https://github.com) account is needed to create a Visual Essay.  If you don't have a Github account yet one can be created from the [Join Github](https://github.com/signup) page.
 
-## 2. Create a Github file with sample Visual Essay text
+2. Create a Github file with sample Visual Essay text
 
 In this step a Markdown file is created in a Github repository, either an existing repository or a new one created for this quick start.
 
