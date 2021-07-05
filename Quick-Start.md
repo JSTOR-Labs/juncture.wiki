@@ -1,4 +1,4 @@
-[:arrow_heading_up: User Guide](user-guide)
+[:information_source: User Guide](user-guide)
 
 This is a quick start guide for those that are anxious to get started.
 
