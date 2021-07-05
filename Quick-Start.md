@@ -1,16 +1,14 @@
-This is a quick start guide for folks that are anxious to get started.
+This is a quick start guide for those that are anxious to get started.  A more detai
 
-## Sign in to Github
+## 1. Sign in to Github
 
-## Create a simple Visual Essay
+## 2. Create a simple Visual Essay
 
-### Create a Visual Essay in a Github repository
-
-In this option a Visual Essay is created in a Github repository, either an existing repository or a new one created for this quick start.
+In this step a Visual Essay is created in a Github repository, either an existing repository or a new one created for this quick start.
 
 If a new repository is needed, one can be easily created from the `Repositories` tab on your Github account home page.  From this tab select the green `New` button found in the top-right region of the page.  When creating a Visual Essay in a new repository it is convenient to check the `Add a README file` option on the creation page.  We can then use the auto-created `README.md` file for the Visual Essay content.
 
-If an existing repository will be used for the Visual Essay navigate to the repository home page and select the `Create new file` option from the `Add file` dropdown menu button found near the top of the page.  File names created via the web interface can only contain alphanumeric characters, periods, and hyphens (-).  The new file must include a `.md` extension indicating that its contents are [Markdown](https://guides.github.com/features/mastering-markdown/), for instance `my-new-essay.md`.
+If an existing repository will be used for the Visual Essay, navigate to the repository home page and select the `Create new file` option from the `Add file` dropdown menu button found near the top of the page.  If a `README.md` file already exists for this repository a new file name will be needed for the file, otherwise using `README.md` is a good choice.  File names created via the web interface can only contain alphanumeric characters, periods, and hyphens (-).  The new file must include a `.md` extension indicating that its contents are [Markdown](https://guides.github.com/features/mastering-markdown/), for instance `my-new-essay.md`.
 
 Copy and paste the following text into the newly created file using the Github text editor.  After the text has been copied into the editor save the contents using the green `Commit changes` button located at the bottom of the page.  Refer to the [Anatomy of a Visual Essay](anatomy-of-a-visual-essay) page for a description of the elements contained in this example essay file.  After saving the text a `View as Visual Essay` button will be displayed at the top of the file.  Press this button to see the Markdown text in the new file rendered as an interactive Visual Essay.
 
@@ -64,5 +62,3 @@ Multiple viewers may be defined for a single paragraph of text.  The first viewe
 [^1]: [Wikipedia: Girl with a Pearl Earring](https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring)
 
 ```
-
-### Option 2: Create a Visual Essay in a forked Juncture repository
