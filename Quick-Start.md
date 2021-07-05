@@ -1,4 +1,5 @@
-[<i class="fas fa-home"></i> User Guide Home](user-guide)
+[:top: User Guide Home](user-guide)
+
 This is a quick start guide for those that are anxious to get started.
 
 ## 1. Sign in to Github
