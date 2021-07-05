@@ -1,12 +1,10 @@
 **[User guide](user-guide)**
 
-***
-
-**[Adding content](adding-content)**
-- [Add  page](adding-content#add-a-default-page)
-- [Add a visual essay](adding-content#add-a-visual-essay)
-  - [Visual essay components](visual-essay-components)
-- [Add a custom page](adding-content#add-a-custom-page)
+- **[Adding content](adding-content)**
+  - [Add  page](adding-content#add-a-default-page)
+  - [Add a visual essay](adding-content#add-a-visual-essay)
+    - [Visual essay components](visual-essay-components)
+  - [Add a custom page](adding-content#add-a-custom-page)
 
 **[Juncture site admin](juncture-site-admin)**
 - [Create a Juncture site](juncture-site-admin#create-a-new-juncture-site)
