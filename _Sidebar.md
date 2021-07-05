@@ -1,5 +1,3 @@
-<style>a {font-size:150%;}</style>
-
 **[User guide](user-guide)**
 
 - **[Adding content](adding-content)**
