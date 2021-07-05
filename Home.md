@@ -6,6 +6,8 @@ Additional information can be found on the [Juncture Discussions](https://github
 ❓ &nbsp;&nbsp;[Q&A with the Juncture team and community](https://github.com/JSTOR-Labs/juncture/discussions/categories/q-a)  
 💡 &nbsp;&nbsp;[Suggestions for new features](https://github.com/JSTOR-Labs/juncture/discussions/categories/ideas)  
 
+***
+
 # Juncture User Guide
 
 - [Quick Start Guides](quick-start)
