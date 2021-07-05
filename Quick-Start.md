@@ -1,4 +1,4 @@
-[:information_source: Juncture User Guide](user-guide)
+[:information_source:  User Guide](user-guide)
 
 ***
 
