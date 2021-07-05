@@ -1,4 +1,6 @@
-# User guide
+**[User guide](user-guide)**
+
+***
 
 **[Adding content](adding-content)**
 - [Add  page](adding-content#add-a-default-page)
