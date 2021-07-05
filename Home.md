@@ -1,3 +1,5 @@
+***
+
 This is the home page Juncture documentation.  This site contains documentation for using Juncture to create a single Visual Essay or creating/maintaining rich web sites that include many Visual Essays.
 
 Additional information can be found on the [Juncture Discussions](https://github.com/JSTOR-Labs/juncture/discussions) site.  This includes sections for:
