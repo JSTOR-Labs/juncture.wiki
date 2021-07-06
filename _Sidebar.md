@@ -30,4 +30,4 @@
     - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
 
 - **[Resources and Links](resources)**
-    - [Github Tutorials](Github-Tutorials)
+    - [Github Tutorials and Reference Documentation](Github-Tutorials)
