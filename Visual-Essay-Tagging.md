@@ -18,10 +18,14 @@ HTML tags begin with the `<` character and end with the `>` character.  The text
 
 ## Visual Essay Meta Tags
 
+The two tags in this section, the `ve-config` and `ve-entity` tags, do not directly correspond to a specific visualization but rather are used to provide general data that guides the overall rendering of the essay.  The `ve-config` tag is used to define overall formatting and essay-level metadata such as title and author name(s).  The `ve-entity` tag is used to identify entities (people, locations, organizations, taxon elements, etc) that are referenced in or otherwise applicable to the essay text.  Data associated with entities identified by a ve-entity tag is retrieved from an external knowledge graph. 
+
 - **[Config](Visual-Essay-Config-Tag)** - A **Config** tag (`ve-config`) is added to an essay to define essay-specific attributes, metadata, and behaviors. For example, this tag is often used to define a title and banner image for an essay.
 - **[Entity](Visual-Essay-Entity-Tag)** - TODO
 
 ## Visual Essay Component Tags
+
+The tags in this section are used to declare and configure one or multiple visualizers that are associated with an essay section or paragraph.
 
 - **[Image](Visual-Essay-Image-Tag)** - The **Image** tag (`ve-image`) is used to display an image file (.jpg or .png) in an [International Image Interoperability Framework (IIIF)](https://iiif.io/) viewer.
 - **[Map](Visual-Essay-Map-Tag)** - The **Map** tag (`ve-map`) tag can be used to add an interactive map (using the [Leaflet](https://leafletjs.com/) library) to the essay with multiple options provided for custom overlays, including [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) feature layers and [georeferenced](https://en.wikipedia.org/wiki/Georeferencing) images.  Map overlays are added using the `ve-map-layer` tag.
