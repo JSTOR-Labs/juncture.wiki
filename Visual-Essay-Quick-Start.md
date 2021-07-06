@@ -10,6 +10,8 @@ If a new repository is needed, one can be easily created from the `Repositories`
 
 If an existing repository will be used for the Visual Essay, navigate to the repository home page and select the `Create new file` option from the `Add file` dropdown menu button found near the top of the page. If a `README.md` file already exists for this repository a new file name will be needed for the file, otherwise using `README.md` is a good choice.  File names created via the web interface can only contain alphanumeric characters, periods, and hyphens (-).  The new file must include a `.md` extension indicating that its contents are Markdown, for instance `my-new-essay.md`.
 
+<kbd><img src="https://juncture-digital.org/gifs/create-new-page.gif"></kbd>
+
 Copy and paste the sample text below into the newly created file using the Github text editor.  After the text has been copied into the editor save the file using the green `Commit changes` button located at the bottom of the page.  That's it, we now have a Visual Essay file that can be viewed as an interactive webpage.  To view the rendered version of the essay press the `View as Visual Essay` button displayed at the top of the new file.
 
 Refer to the [Anatomy of a Visual Essay](anatomy-of-a-visual-essay) page for a description of the elements contained in this example essay file.
