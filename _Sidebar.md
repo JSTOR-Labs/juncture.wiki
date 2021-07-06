@@ -31,3 +31,5 @@
 
 - **[Resources and Links](resources)**
     - [Github Tutorials and Reference Documentation](Github-Tutorials)
+    - [Wikidata, Overviews, Tutorials and Reference Documentation](Wikidata-Tutorials)
+
