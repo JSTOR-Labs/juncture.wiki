@@ -1,3 +1,7 @@
+## Text Formatting with Markdown
+
+TODO
+
 ## Visual Essay Meta Tags
 
 - **[Config](config-tag)** - TODO
