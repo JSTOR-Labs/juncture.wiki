@@ -1,21 +1,33 @@
 **[User guide](user-guide)**
 
-- **[Adding content](adding-content)**
-  - [Add  page](adding-content#add-a-default-page)
-  - [Add a visual essay](adding-content#add-a-visual-essay)
+- [Quick Start Guides](Quick-Start-Guides)
+  - [Create a Visual Essay](Visual-Essay-Quick-Start)
+  - [Create a Juncture site](Juncture-Site-Quick-Start)
+
+- **[Information for Content Creators](juncture-for-content-creators)**
+    - [Anatomy of a Visual Essay](Anatomy of a Visual Essay)
+    - [Markdown Primer](Markdown-Primer)
     - [Visual essay tagging](visual-essay-tagging)
-  - [Add a custom page](adding-content#add-a-custom-page)
 
-- **[Juncture site admin](juncture-site-admin)**
-  - [Create a Juncture site](juncture-site-admin#create-a-new-juncture-site)
-  - [Software updates](juncture-site-admin#Update-software-on-an-existing-Juncture-site)
+- **[Information for Site Owners/Administrators](juncture-for-site-administrators)**
+  - [Creating a new Juncture site](Creating-a-new-Juncture-Site)
+  - [Customizing a Juncture site](Customizing-a-Juncture-Site)
+  - [Assigning a Custom Domain](Assigning-a-Custom-Domain)
+  - [Software Updates](Software-Updates)
 
-- **[For developers](juncture-for-developers)**
-  - [Setting up a local environment](juncture-for-developers#Setting-up-a-local-development-environment)
-  - [Using Gitpod](juncture-for-developers#Using-Gitpod)
+- **[Information for Developers](juncture-for-developers)**
+  - [Setting up a development environment](juncture-for-developers#Development-Environments)
   - [Creating new components](juncture-for-developers#Creating-New-Components)
 
-- **[Key technologies and tools](key-technologies-and-tools)**
-  - [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
-  - [Linked Open Data (LOD)](Linked-Open-Data)
+- **[Technical Details](technical-details)**
+    - [Juncture Technical Architecture](Juncture-Technical-Architecture)
+    - [How Juncture Uses Github](How-Juncture-Uses-Github)
+    - [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
+    - [Linked Open Data (LOD)](Linked-Open-Data)
 
+- [Tips and Tricks](tips-and-tricks)
+    - [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
+    - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
+
+- [Resources and Links](resources)
+    - [Github Tutorials[Github-Tutorials]
