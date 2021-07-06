@@ -15,7 +15,7 @@ Additional information can be found on the [Juncture Discussions](https://github
   - [Create a Juncture site](Juncture-Site-Quick-Start)
 
 - **[Information for Content Creators](juncture-for-content-creators)**
-    - [Anatomy of a Visual Essay](Anatomy of a Visual Essay)
+    - [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
     - [Markdown Primer](Markdown-Primer)
     - [Visual essay tagging](visual-essay-tagging)
 
