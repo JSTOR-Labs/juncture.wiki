@@ -10,13 +10,13 @@ Additional information can be found on the [Juncture Discussions](https://github
 
 # Juncture User Guide
 
-- **[Juncture Overview](Juncture-Overview)**
+**[Juncture Overview](Juncture-Overview)**
 
-- **[Quick Start Guides](Quick-Start-Guides)**
+**[Quick Start Guides](Quick-Start-Guides)**
   - [Create a Visual Essay](Visual-Essay-Quick-Start)
   - [Create a Juncture site](Juncture-Site-Quick-Start)
 
-- **[Information for Content Creators](juncture-for-content-creators)**
+**[Information for Content Creators](juncture-for-content-creators)**
     - [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
     - [Markdown Primer](Markdown-Primer)
     - [Visual essay tagging](visual-essay-tagging)
