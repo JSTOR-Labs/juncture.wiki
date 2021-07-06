@@ -10,8 +10,8 @@ Additional information can be found on the [Juncture Discussions](https://github
 
 # Juncture User Guide
 
-- [Quick Start Guides](quick-start)
-  - [Create a Visual Essay]()
+- [Quick Start Guides](Quick-Start)
+  - [Create a Visual Essay](Visual-Essay-Quick-Start)
   - [Create a Juncture site]()
 - [Information for Content Creators](juncture-for-content-creators)
 - [Information for Site Owners/Administrators](juncture-for-site-administrators)
