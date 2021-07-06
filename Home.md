@@ -20,6 +20,8 @@ Additional information can be found on the [Juncture Discussions](https://github
 - [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
 - [Markdown Primer](Markdown-Primer)
 - [Visual essay tagging](visual-essay-tagging)
+- [Sample Visual Essay ](Sample-Visual-Essay)
+
 
 **[Information for Site Owners/Administrators](juncture-for-site-administrators)**
 - [Creating a new Juncture site](Creating-a-new-Juncture-Site)
