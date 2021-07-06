@@ -38,6 +38,7 @@ Additional information can be found on the [Juncture Discussions](https://github
 - **[Tips and Tricks](tips-and-tricks)**
     - [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
     - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
+    - [Finding and Using Images](Finding-and-Using-Images)
 
 - **[Resources and Links](resources)**
     - [Github Tutorials and Reference Documentation](Github-Tutorials)
