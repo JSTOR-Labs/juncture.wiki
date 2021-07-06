@@ -27,21 +27,21 @@ Additional information can be found on the [Juncture Discussions](https://github
 - [Assigning a Custom Domain](Assigning-a-Custom-Domain)
 - [Software Updates](Software-Updates)
 
-- **[Information for Developers](juncture-for-developers)**
-  - [Setting up a development environment](juncture-for-developers#Development-Environments)
-  - [Creating new components](juncture-for-developers#Creating-New-Components)
+**[Information for Developers](juncture-for-developers)**
+- [Setting up a development environment](juncture-for-developers#Development-Environments)
+- [Creating new components](juncture-for-developers#Creating-New-Components)
 
-- **[Technical Details](technical-details)**
-    - [Juncture Technical Architecture](Juncture-Technical-Architecture)
-    - [How Juncture Uses Github](How-Juncture-Uses-Github)
-    - [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
-    - [Linked Open Data (LOD)](Linked-Open-Data)
+**[Technical Details](technical-details)**
+- [Juncture Technical Architecture](Juncture-Technical-Architecture)
+- [How Juncture Uses Github](How-Juncture-Uses-Github)
+- [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
+- [Linked Open Data (LOD)](Linked-Open-Data)
 
-- **[Tips and Tricks](tips-and-tricks)**
-    - [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
-    - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
-    - [Finding and Using Images](Finding-and-Using-Images)
+**[Tips and Tricks](tips-and-tricks)**
+- [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
+- [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
+- [Finding and Using Images](Finding-and-Using-Images)
 
-- **[Resources and Links](resources)**
-    - [Github Tutorials and Reference Documentation](Github-Tutorials)
-    - [Wikidata, Overviews, Tutorials and Reference Documentation](Wikidata-Tutorials)
+**[Resources and Links](resources)**
+- [Github Tutorials and Reference Documentation](Github-Tutorials)
+- [Wikidata, Overviews, Tutorials and Reference Documentation](Wikidata-Tutorials)
