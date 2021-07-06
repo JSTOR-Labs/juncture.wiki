@@ -25,9 +25,9 @@
     - [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
     - [Linked Open Data (LOD)](Linked-Open-Data)
 
-- [Tips and Tricks](tips-and-tricks)
+- **[Tips and Tricks](tips-and-tricks)**
     - [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
     - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
 
-- [Resources and Links](resources)
-    - [Github Tutorials[Github-Tutorials]
+- **[Resources and Links](resources)**
+    - [Github Tutorials](Github-Tutorials)
