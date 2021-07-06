@@ -40,4 +40,4 @@ Additional information can be found on the [Juncture Discussions](https://github
     - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
 
 - **[Resources and Links](resources)**
-    - [Github Tutorials](Github-Tutorials)
+    - [Github Tutorials and Reference Documentation](Github-Tutorials)
