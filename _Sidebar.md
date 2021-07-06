@@ -1,6 +1,6 @@
 **[User guide](user-guide)**
 
-- [Quick Start Guides](Quick-Start-Guides)
+- **[Quick Start Guides](Quick-Start-Guides)**
   - [Create a Visual Essay](Visual-Essay-Quick-Start)
   - [Create a Juncture site](Juncture-Site-Quick-Start)
 
