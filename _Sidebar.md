@@ -3,7 +3,7 @@
 - **[Adding content](adding-content)**
   - [Add  page](adding-content#add-a-default-page)
   - [Add a visual essay](adding-content#add-a-visual-essay)
-    - [Visual essay components](visual-essay-components)
+    - [Visual essay tagging](visual-essay-tagging)
   - [Add a custom page](adding-content#add-a-custom-page)
 
 - **[Juncture site admin](juncture-site-admin)**
