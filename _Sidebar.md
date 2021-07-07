@@ -1,4 +1,4 @@
-**[User guide](user-guide)**
+**[User guide](/)**
 
 # Juncture User Guide
 
