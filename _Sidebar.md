@@ -1,5 +1,3 @@
-**[User guide]()**
-
 # Juncture User Guide
 
 **[Juncture Overview](Juncture-Overview)**
