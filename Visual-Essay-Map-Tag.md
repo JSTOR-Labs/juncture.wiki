@@ -56,7 +56,7 @@ The following attributes control marker and geojson formatting:
 - __fill-opacity__:  Default=`0.5`
 
 
-### Custom Markers and Image Overlay
+# Custom Markers and Image Overlay
 
 The following tag uses a [Leaflet Icon](https://leafletjs.com/examples/custom-icons/) to create a custom marker or put an image on the map. The syntax for the basic tag is:
 ```html
@@ -78,7 +78,7 @@ Below are the available options for the map marker tag.
 - **className** - A custom class name to assign to both primary and shadow images. Used for custom CSS styling.
 
 
-### Interactions
+# Interactions
 
 - __flyto__:  The `flyto` action takes a comma-delimited value consisting latitude, longitude, and zoom level.  
 Below are example `flyto` actions for Rome, one for a `click` event and another for a `mouseover` (hover) event:  
