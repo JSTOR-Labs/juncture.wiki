@@ -58,10 +58,11 @@ The following attributes control marker and geojson formatting:
 
 ### Custom Markers and Image Overlay
 
-The following tag uses a [Leaflet Icon](https://leafletjs.com/examples/custom-icons/) to create a custom marker or put an image on the map. The basic tag is `<param ve-map-marker>` and the options are:
+The following tag uses a [Leaflet Icon](https://leafletjs.com/examples/custom-icons/) to create a custom marker or put an image on the map. The syntax for the basic tag is:
 ```html
 <param ve-map-marker>
 ```
+Below are the available options for the map marker tag.
 
 ## Options:
 
