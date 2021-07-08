@@ -2,7 +2,7 @@ The plant specimen viewer is used to display a high resolution image for a plant
 
 An example of the plant specimen viewer component below:
 
-<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-plant-specimen.png" height="700">
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-plant-specimen.png" height="600">
 
 ## Syntax
 ```html
