@@ -19,7 +19,7 @@ Additional information can be found on the [Juncture Discussions](https://github
 **[Information for Content Creators](juncture-for-content-creators)**
 - [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
 - [Markdown Primer](Markdown-Primer)
-- [Visual essay tagging](visual-essay-tagging)
+- [Visual essay tags](visual-essay-tags)
 - [Sample Visual Essay ](Sample-Visual-Essay)
 
 
