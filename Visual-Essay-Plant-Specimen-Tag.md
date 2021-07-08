@@ -1,5 +1,15 @@
 The plant specimen viewer is used to display a high resolution image for a plant type specimen retrieved from the [Global Plants](https://https://plants.jstor.org) database.
 
+An example of the plant specimen viewer component below:
+
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-plant-specimen.png" height="700">
+
+## Syntax
+```html
+<param ve-plant-specimen>
+```
+
+
 ## Options
 - __eid__:  The Wikidata QID for a species-level taxon name.  For example, [Q12844029](https://www.wikidata.org/entity/Q624242)
 - __max__: The maximum number of specimens to return
