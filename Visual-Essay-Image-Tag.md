@@ -6,7 +6,7 @@ The visual essays image viewer is able to both use an existing IIIF manifest (su
 
 An example of the image component below:
 
-<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-image.png" height="700">
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-image.png" height="600">
 
 ## Syntax
 ```html
