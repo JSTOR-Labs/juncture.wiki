@@ -5,7 +5,7 @@
 - [Juncture Site Quick Start](Juncture-Site-Quick-Start)
 - [Juncture for Site Administrators](juncture-for-site-administrators)
 - [Creating a new Juncture Site](Creating-a-new-Juncture-Site)
-- [Assigning a Custom Domain)(Assigning-a-Custom-Domain)
+- [Assigning a Custom Domain](Assigning-a-Custom-Domain)
 - [Software Updates](Software-Updates)
 - [Juncture Technical Architecture](Juncture-Technical-Architecture)
 - [How Juncture Uses Github](How-Juncture-Uses-Github)
