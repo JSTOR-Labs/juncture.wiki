@@ -2,7 +2,7 @@ The video viewer is used to associate and display a video with a text element.  
 
 Below is an example of the video component:
 
-<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-video.png" height="600">
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-video.png" height="500">
 
 ## Syntax
 ```html
