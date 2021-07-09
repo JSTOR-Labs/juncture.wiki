@@ -7,7 +7,7 @@ Markdown is a simple way to format text. It allows you to mark text, so that it 
 
 In this quick lesson, we'll use a free online Markdown Editor called [Dillinger](http://dillinger.io). (You could also use another editor such as [StackEdit](http://stackedit.io) or [Editor.md](https://pandao.github.io/editor.md/en.html). Whatever editor you choose, the editor will display the original text that you edit on the left and preview the transformed text (as it would appear in a web browser) on the right side. Select all the text in the Markdown box on the left and delete it so we can start with a fresh slate. Try creating each of these in your editor!
 
-![Deleting all the text in left box of Dillinger](delete-left-box.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/delete-left-box.gif" height="400">
 
 # Create Headers/Titles
 <param id="headers">
@@ -18,7 +18,7 @@ A header is text that starts a new section, like a title. To create a large head
 # Example Header
 ```
 
-![Creating different size headers](headers.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/headers.gif" height="400">
 
 # Add emphasis with Italic and Bold
 <param id="emphasis">
@@ -41,7 +41,8 @@ or
 __bold text__
 ```
 
-![Adding emphasis](emphasis.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/emphasis.gif" height="400">
+
 
 # Create lists (Bulleted and Numbered)
 <param id="lists">
@@ -58,7 +59,7 @@ Create a bulleted list using asterisks. Create a numbered list using numbers fol
 3. Numbered item 3
 ```
 
-![Creating lists](https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/bullets.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/bullets.gif" height="400">
 
 # Create hyperlinks
 <param id="links">
@@ -68,7 +69,7 @@ Create hyperlinks by putting the link text in brackets and the link address in p
 Check out [JSTOR Labs](http://labs.jstor.org)
 ```
 
-![Creating a hyperlink](hyperlinks.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/hyperlinks.gif" height="400">
 
 # Insert images
 <param id="images">
@@ -78,7 +79,7 @@ Insert images by starting with an exclamation point, followed by an image descri
 ![Description of image for accessibility](http://example.com/imagelocation.jpg)
 ```
 
-![Inserting images](images.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/images.gif" height="400">
 
 # Insert a Horizontal Rule/Divider<a name="dividers"></a>
 
@@ -89,7 +90,7 @@ Insert a horizontal rule by writing three underscores, asterisks, or hyphens in 
 ___
 ```
 
-![Insert a horizontal rule](hrule.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/hrule.gif" height="400">
 
 # Insert Footnotes
 <param id="footnotes">
@@ -103,7 +104,7 @@ This needs some evidence. [^1]
 [^1]: See the work of Dr. Pepper for more information.
 ```
 
-![Adding a footnote](citation.gif)
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/gifs/citation.gif" height="400">
 
 
 # Print your own Markdown Cheat Sheet
