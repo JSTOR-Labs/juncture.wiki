@@ -1,5 +1,9 @@
 The video viewer is used to associate and display a video with a text element.  Youtube videos are supported in the current version of the visual essay tool.  Other streaming services may be added in future versions.
 
+Below is an example of the video component:
+
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/ve-video.png" height="600">
+
 ## Syntax
 ```html
 <param ve-video>
