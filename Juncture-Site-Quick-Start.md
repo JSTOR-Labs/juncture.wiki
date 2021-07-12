@@ -17,4 +17,12 @@ At this point you will have a functioning Juncture site that can be accessed fro
 
 ## Customize your new Juncture Site
 
-A new Juncture site that has been created by forking will include the same content as the source repository.  In this section we will make a couple of simple updates to illustrate the basic process for updating existing content or adding new content.  Refer to [this documentation page] for a more comprehensive treatment of Juncture site customization. 
+A new Juncture site that has been created by forking will include the same content as the source repository.  In this section we will make a couple of simple updates to illustrate the basic process for updating existing content or adding new content.  Refer to [this documentation page](Customizing-a-Juncture-Site) for a more comprehensive treatment of Juncture site customization.
+
+### Update the home page
+
+### Add a new page
+
+### Create page links
+
+### Update the site navigation menu
