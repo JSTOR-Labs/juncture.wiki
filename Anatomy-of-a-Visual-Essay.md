@@ -1,6 +1,13 @@
 Here we take an in-depth look at the various elements in a Visual Essay.
 
-A Visual Essay starts with some text.  The text can be formatted using Markdown tags.  The most important point to keep in mind when creating a visual essay is that text blocks (adjacent lines of text with no intervening blank lines) define the basic elements in a visual essay.  One or more visualizations can be associated with each text block.  The association of a visualization with a text block is accomplished by adding a visual essay tag that defines the visualization to use and any attributes required.
+A Visual Essay starts with some text.  The text can be formatted using Markdown tags.  The most important point to keep in mind when creating a visual essay is that text blocks (adjacent lines of text with no intervening blank lines) define the basic elements in a visual essay.  One or more visualizations can be associated with each text block.  The association of a visualization with a text block is accomplished by adding a visual essay tag that defines the visualization to use and any attributes required.  Visual essay tags are often "attached" to an by appending the tag to the relevant text block (paragraph).  A visual essay tag must start at the beginning of a line.  Below is an example associating an interactive map with a block of text.
+
+```html
+Philadelphia, colloquially Philly, is a city in the state of Pennsylvania in the United States. 
+It is the sixth-most-populous city in the United States and the most populous city in the state 
+of Pennsylvania, with a 2019 estimated population of 1,584,064.
+<param ve-map center="39.953,-75.164" zoom="4">
+```
 
 ---
 
@@ -21,6 +28,7 @@ All of those parts can also be found in visual essays, but visual essays might a
 * Maps and Layers
 * Linked Open Data
 * Network Graphs
+* And other visualizations
 
 To create these features, a visual essay depends on some level of coding that describes for readers what should appear on the screen at any given time. Our goal in creating the Visual Essay Tool has been to balance the performative possibilities of your essay with the complexity of code. In doing so, we have sought to tuck code under the hood that the average scholar may find overwhelming—yet sufficiently expose the levers and buttons that are likely to help make sophisticated arguments. We create this balance—between accessibility and complexity—from author feedback. So please reach out if you feel like we're holding you back!
 
