@@ -24,11 +24,16 @@ A new Juncture site that has been created by forking will include the same conte
 1. Navigate to the home page for your new Juncture repository, the URL will be `https://github.com/<YOUR-GH-USERNAME>/<YOUR-GH-REPOSITORY>`
 2. From the repository home page select the edit button (the *pencil icon* found in the top-right section of the document viewer pane).  This will open the Github text editor in your browser.
 3. Add, remove, or update the text as desired.  A `Preview` tab is available at the top of the editor window to view changes prior to saving. 
-4. Save the changes by selecting the green `Commit changes` found at the bottom of the page.  Note that optional fields are available in the *Commit changes form* for adding a title and/or description of the change.
+4. Save the changes by selecting the green `Commit changes` button found at the bottom of the page.  Note that optional fields are available in the **Commit changes form** for adding a title and/or description of the change.
 
 After saving (committing) your changes the updated home page will be visible on from the rendered site, using your sites Github Pages URL (`https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>`).
 
 ### Change the sites default title, tagline, and banner image
+
+A title, tagline (or author name), and banner image can be defined for each page (visual essay) on the site.  The site also provides defaults for pages that do not explicitly one or more of these values.  The site defaults are defined in a configuration (name `config.yaml`) file located at the root of the repository.  The initial version of a forked Juncture repository does not contain a `config.yaml` file.  A template for this file is provided to get started.
+
+1. **Copy the contents of the config template.** - Navigate to the home page for your new Juncture repository, the URL will be `https://github.com/<YOUR-GH-USERNAME>/<YOUR-GH-REPOSITORY>` and copy the contents of the `config.template.yaml` file.  This can be done by clicking on the `config.template.yaml` file name in the file list and then clicking on the `Raw` button found in the file tool bar.  After clicking the `Raw` button the contents of the file will be shown in the browser window.  Select and copy the page contents.
+2. **Paste the template text into new config file** - Return to the repository home page and select the `Create new file` option from the `Add file` pulldown menu found in the top section of the page.  In the new file form enter `config.yaml` in the fine name input field (with `Name your file...` placeholder).  Past the copied text from the template into the text editor pane and press the green `Commit new file` button to create the new config file.
 
 ### Add a new page
 
