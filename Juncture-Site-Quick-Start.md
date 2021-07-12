@@ -26,7 +26,7 @@ A new Juncture site that has been created by forking will include the same conte
 3. Add, remove, or update the text as desired.  A `Preview` tab is available at the top of the editor window to view changes prior to saving. 
 4. Save the changes by selecting the green `Commit changes` found at the bottom of the page.  Note that optional fields are available in the *Commit changes form* for adding a title and/or description of the change.
 
-After saving (committing) your changes the updated home page will be visible on from the rendered site, using your sites Github Pages URL (https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>).
+After saving (committing) your changes the updated home page will be visible on from the rendered site, using your sites Github Pages URL (`https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>`).
 
 ### Change the sites default title, tagline, and banner image
 
