@@ -33,7 +33,31 @@ After saving (committing) your changes the updated home page will be visible on 
 A title, tagline (or author name), and banner image can be defined for each page (visual essay) on the site.  The site also provides defaults for pages that do not explicitly one or more of these values.  The site defaults are defined in a configuration (name `config.yaml`) file located at the root of the repository.  The initial version of a forked Juncture repository does not contain a `config.yaml` file.  A template for this file is provided to get started.
 
 1. **Copy the contents of the config template.** - Navigate to the home page for your new Juncture repository, the URL will be `https://github.com/<YOUR-GH-USERNAME>/<YOUR-GH-REPOSITORY>` and copy the contents of the `config.template.yaml` file.  This can be done by clicking on the `config.template.yaml` file name in the file list and then clicking on the `Raw` button found in the file tool bar.  After clicking the `Raw` button the contents of the file will be shown in the browser window.  Select and copy the page contents.
-2. **Paste the template text into new config file** - Return to the repository home page and select the `Create new file` option from the `Add file` pulldown menu found in the top section of the page.  In the new file form enter `config.yaml` in the fine name input field (with `Name your file...` placeholder).  Past the copied text from the template into the text editor pane and press the green `Commit new file` button to create the new config file.
+2. **Paste the template text into new config file** - Return to the repository home page and select the `Create new file` option from the `Add file` pulldown menu found in the top section of the page.  In the new file form enter `config.yaml` in the fine name input field (with `Name your file...` placeholder).  Paste the copied text from the template into the text editor pane and press the green `Commit new file` button to create the new config file.
+3. **Modify the contents of the new config.yaml file** - Try changing the Title, tagline and banner values (note that the banner value must be a valid image URL).  Save the updated file using the `Commit changes` button.  Below is an example of an updated config file.
+
+```yaml
+title: My new Juncture site
+tagline: With a custom tagline
+banner: https://upload.wikimedia.org/wikipedia/commons/c/c4/Himalayas_in_the_morning_light.jpg
+#favicon: <favicon url>
+#logo: <logo url>
+
+# When using a custom domain these fields must be updated to match
+# the Github account and repository name
+#acct: <GitHub account/username>
+#repo: <GitHub repository>
+
+######################################################
+# Defines options shown in the header navigation menu
+######################################################
+nav:
+- label: View page source
+  icon: fas fa-file-code
+  action: view-markdown
+```
+
+
 
 ### Add a new page
 
