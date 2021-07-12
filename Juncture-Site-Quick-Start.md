@@ -6,6 +6,7 @@ There are a couple of methods for creating a Juncture-powered web site.  In this
 
 A `fork` is a simply a full copy of a Git (Github) repository, in this instance the [Juncture](https://github.com/JSTOR-Labs/juncture) repository.  The forked repository is an exact copy of the source repository at the time of forking.  
 
+## Create a new Juncture Site
 To create a new Juncture site using the `fork` method:
 1. Navigate to the [Juncture repository page](https://github.com/JSTOR-Labs/juncture) and select the `Fork` button found at the top-right of the page.  After pressing this button a full copy of the Juncture repository contents will be copied into your person Github account.  Note that after the forking has been performed (it only takes a few seconds) your browser page is opened in your forked copy.
 2. From your forked copy of the Juncture repository select the `Settings` button from the menu in the top section of the page.  From this Setting page:
@@ -14,3 +15,6 @@ To create a new Juncture site using the `fork` method:
 
 At this point you will have a functioning Juncture site that can be accessed from the Github Pages URL `https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>` (replacing the `<YOUR-GH-USERNAME>` and `<YOUR-GH-REPOSITORY>` vales with your Github username and the name of the forked repository).  Note that the Github Pages URL may initially return a `404 Not Found` error.  This is not uncommon for a few minutes after a repository is created and configured for Github pages hosting.  If so, check back occasionally.  The link will eventually work.
 
+## Customize your new Juncture Site
+
+A new Juncture site that has been created by forking will include the same content as the source repository.  In this section we will make a couple of simple updates to illustrate the basic process for updating existing content or adding new content.  Refer to [this documentation page] for a more comprehensive treatment of Juncture site customization. 
