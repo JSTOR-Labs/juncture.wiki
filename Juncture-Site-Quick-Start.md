@@ -21,8 +21,17 @@ A new Juncture site that has been created by forking will include the same conte
 
 ### Update the home page
 
+1. Navigate to the home page for your new Juncture repository, the URL will be `https://github.com/<YOUR-GH-USERNAME>/<YOUR-GH-REPOSITORY>`
+2. From the repository home page select the edit button (the *pencil icon* found in the top-right section of the document viewer pane).  This will open the Github text editor in your browser.
+3. Add, remove, or update the text as desired.  A `Preview` tab is available at the top of the editor window to view changes prior to saving. 
+4. Save the changes by selecting the green `Commit changes` found at the bottom of the page.  Note that optional fields are available in the *Commit changes form* for adding a title and/or description of the change.
+
+After saving (committing) your changes the updated home page will be visible on from the rendered site, using your sites Github Pages URL (https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>).
+
+### Change the sites default title, tagline, and banner image
+
 ### Add a new page
 
-### Create page links
+### Create page link to new page
 
-### Update the site navigation menu
+### Add new page to site navigation menu
