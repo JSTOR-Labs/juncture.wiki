@@ -63,6 +63,28 @@ In this example we will add a new page to the site and create a link to it on th
 
 There are two options for creating a new page.  The first is to simply create the new file with a `.md` file extension, for example, `sample-essay.md`.  The second (and recommended) option is to create a folder with the desired name (without the `.md` extension) and in that folder create a `README.md` file for the page contents.  The second approach has the advantage of providing a folder for holding any resource files (like local images) that might be used in the page.  In this example we will use the folder approach.
 
-1. **Create a folder and README.md file** - Again, navigate to the home page for your new Juncture repository and select the `Create new file` option from the `Add file` dropdown menu.  In the file name input field enter `sample-essay/README.md`.  In the editor pane for this new file, copy/paste the contents of the [sample visual essay](sample-visual-essay) page.
+1. **Create a folder and README.md file** - Again, navigate to the home page for your new Juncture repository and select the `Create new file` option from the `Add file` dropdown menu.  In the file name input field enter `sample-essay/README.md`.  In the editor pane for this new file, copy/paste the contents of the [sample visual essay](sample-visual-essay) page.  After the text has been added save the file using the `Commit changes` button.
+2. **Create a link to the new page on the home page** - From the repository home page click the edit button (pencil icon) and add the following text somewhere on the page and save the updated file.
+
+```markdown
+This is a link to [my new essay](sample-essay).
+```
+
+3. **View the added essay using the new link** - Use the site Github Pages URL (`https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>`) to view the updated home page and click on the `my new essay` link.  If everything worked the new visual essay should be displayed.
 
 ### Add new page to site navigation menu
+
+In this example we will an entry in the site navigation menu for our new essay.
+
+1. **Open the site config file** - From the repository home page click on the `config.yaml` file and then click on the edit button.  In the editor pane add the following text below the existing entry in the `nav` section of the file and save the updated file.
+
+```yaml
+- label: My new essay
+  icon: fas fa-file-code
+  action: load-page
+  path: /sample-essay
+```
+
+2. **View the added essay using the new menu item** - Use the site Github Pages URL (`https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>`) to view the site home page and click menu button in the top left corner of the header.  From the menu select the `My new essay` link.  Again, if everything worked, the new essay page will display.
+
+Regarding the menu icons: Juncture uses the [Font Awesome] icon library.  The free icon set can be seen at https://fontawesome.com/v5.15/icons?d=gallery&p=2&m=free.  To use a different icon for the menu replace the text in the `icon:` field with the new value.
