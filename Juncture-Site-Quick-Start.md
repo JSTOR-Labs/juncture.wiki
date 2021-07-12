@@ -1,10 +1,16 @@
-In addition to providing code for transforming simple text files into interactive web pages, Juncture can also be used to transform multiple text files into a fully functioning website with headers, footers, navigation menus, contact forms, etc.  Since Juncture is a framework designed to be customized and extended the possibilities are limitless. In this quick start guide we will create a simple website that ueses the Github Pages domain.  A custom domain can easily be associated with the site if desired.
+In addition to providing code for transforming simple text files into interactive web pages, Juncture can also be used to transform multiple text files into a fully functioning website with headers, footers, navigation menus, contact forms, etc.  Juncture is a framework designed to be customized and extended.  This extensibility provides limitless possibilities. 
+
+In this quick start guide we will create a simple website that uses the Github Pages domain.  A custom domain can easily be associated with the site if desired.
 
 There are a couple of methods for creating a Juncture-powered web site.  In this guide we will use the **Fork** method which is the easiest and would suffice for most users.  Other methods are available and are discussed [here](todo).
 
-A `fork` is a copy of a Git (Github) repository, in this instance the Juncture repository.  The forked repository is an exact copy of the source repository at the time of forking.  
+A `fork` is a simply a full copy of a Git (Github) repository, in this instance the [Juncture](https://github.com/JSTOR-Labs/juncture) repository.  The forked repository is an exact copy of the source repository at the time of forking.  
 
-1. Navigate to the [Juncture repository page](https://github.com/JSTOR-Labs/juncture) and select the `Fork` button found at the top-right of the page.  After pressing this button a full copy of the Juncture repository contents will be copied into your person Github account.
-2. From your forked copy of the Juncture repository select the `Settings` button from the menu in the top section of the page.  In this Setting page:
+To create a new Juncture site using the `fork` method:
+1. Navigate to the [Juncture repository page](https://github.com/JSTOR-Labs/juncture) and select the `Fork` button found at the top-right of the page.  After pressing this button a full copy of the Juncture repository contents will be copied into your person Github account.  Note that after the forking has been performed (it only takes a few seconds) your browser page is opened in your forked copy.
+2. From your forked copy of the Juncture repository select the `Settings` button from the menu in the top section of the page.  From this Setting page:
   - In the main `Options` tab, rename the repository, if desired
   - In the `Pages` tab, enable GitHub pages by selecting the `main` branch option in the `Source` pulldown selector and press the `Save` button.
+
+At this point you will have a functioning Juncture site that can be accessed from the Github Pages URL `https://<YOUR-GH-USERNAME>.github.io/<YOUR-GH-REPOSITORY>` (replacing the `<YOUR-GH-USERNAME>` and `<YOUR-GH-REPOSITORY>` vales with your Github username and the name of the forked repository).  Note that the Github Pages URL may initially return a `404 Not Found` error.  This is not uncommon for a few minutes after a repository is created and configured for Github pages hosting.  If so, check back occasionally.  The link will eventually work.
+
