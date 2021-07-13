@@ -15,6 +15,7 @@ Additional information can be found on the [Juncture Discussions](https://github
 **[Quick Start Guides](Quick-Start-Guides)**
 - [Create a Visual Essay](Visual-Essay-Quick-Start)
 - [Create a Juncture site](Juncture-Site-Quick-Start)
+- [Viewing and Sharing Visual Essays](Viewing-and-Sharing-Visual-Essays)
 
 **[Information for Content Creators](juncture-for-content-creators)**
 - [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
