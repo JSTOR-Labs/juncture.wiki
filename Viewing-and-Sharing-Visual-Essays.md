@@ -17,7 +17,7 @@ All Visual Essays can be viewed from the Juncture website.  For Visual Essays vi
 The URL for a Visual Essay hosted on a personal Juncture site is: `https://<Github-account>.github.io/<Github-repository>/essay-path`
 
 **Examples:**
-- [https://jstor-labs.github.io/visual-essay-samples](https://juncture-digital.org/jstor-labs/juncture-examples) - Displays the Visual Essay located in the `README.md` file located at the root of the `juncture-examples` repository in the `jstor-labs` Github account.
-- [https://jstor-labs.github.io/juncture-examples/girl-with-a-pearl-earring](https://juncture-digital.org/jstor-labs/juncture-examples/girl-with-a-pearl-earring) - Displays a non-default Visual Essay from the `juncture-examples` repository in the `jstor-labs` Github account.
+- [https://jstor-labs.github.io/juncture-examples](https://jstor-labs.github.io/juncture-examples) - Displays the Visual Essay located in the `README.md` file located at the root of the `juncture-examples` repository in the `jstor-labs` Github account.
+- [https://jstor-labs.github.io/juncture-examples/girl-with-a-pearl-earring](https://jstor-labs.github.io/juncture-examples/girl-with-a-pearl-earring) - Displays a non-default Visual Essay from the `juncture-examples` repository in the `jstor-labs` Github account.
 
 ### Custom Domains
