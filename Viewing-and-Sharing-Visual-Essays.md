@@ -12,9 +12,11 @@ All Visual Essays can be viewed from the Juncture website.  For Visual Essays vi
 
 ## Personal Juncture Site URLs
 
+In this section we see how URLs are formed for Visual Essays in a Juncture site.  A Juncture site is a Github repository that has been configured as a web hosting repository using [Github Pages](https://pages.github.com/) and optionally configured with a custom domain.  Note that the `juncture-digital.org` URLs described above will still work when the repository is configured as a Juncture site.
+
 ### Github Pages
 
-When a Juncture site is created in your personal Github account the [Github Pages](https://pages.github.com/) repository feature is enabled.  Github Pages turns a regular Github repository into a web site hosting platform.  The URL for a Visual Essay hosted on a personal Juncture site (using Github Pages) is: `https://<Github-account>.github.io/<Github-repository>/essay-path`
+When a Juncture site is created in your personal Github account the Github Pages repository feature is enabled.  Github Pages turns a regular Github repository into a web site hosting platform.  The URL for a Visual Essay hosted on a personal Juncture site (using Github Pages) is: `https://<Github-account>.github.io/<Github-repository>/essay-path`
 
 **Examples:**
 - [https://jstor-labs.github.io/juncture-examples](https://jstor-labs.github.io/juncture-examples) - Displays the Visual Essay located in the `README.md` file located at the root of the `juncture-examples` repository in the `jstor-labs` Github account.
