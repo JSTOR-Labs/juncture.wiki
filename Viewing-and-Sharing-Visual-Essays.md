@@ -14,10 +14,19 @@ All Visual Essays can be viewed from the Juncture website.  For Visual Essays vi
 
 ### Github Pages
 
-The URL for a Visual Essay hosted on a personal Juncture site is: `https://<Github-account>.github.io/<Github-repository>/essay-path`
+When a Juncture site is created in your personal Github account the [Github Pages](https://pages.github.com/) repository feature is enabled.  Github Pages turns a regular Github repository into a web site hosting platform.  The URL for a Visual Essay hosted on a personal Juncture site (using Github Pages) is: `https://<Github-account>.github.io/<Github-repository>/essay-path`
 
 **Examples:**
 - [https://jstor-labs.github.io/juncture-examples](https://jstor-labs.github.io/juncture-examples) - Displays the Visual Essay located in the `README.md` file located at the root of the `juncture-examples` repository in the `jstor-labs` Github account.
 - [https://jstor-labs.github.io/juncture-examples/girl-with-a-pearl-earring](https://jstor-labs.github.io/juncture-examples/girl-with-a-pearl-earring) - Displays a non-default Visual Essay from the `juncture-examples` repository in the `jstor-labs` Github account.
 
 ### Custom Domains
+
+A custom domain can be used instead of the `github.io` domain when using Juncture to host a website from your Github Pages powered repository.    The URL for a Visual Essay hosted on a personal Juncture site (using a custom domain) is: `https://<your-custom-domain>/essay-path`
+
+**Examples:**
+
+In these examples we use the custom domain `lab.plant-humanities.org` which has been applied to the Github Pages enabled `JSTOR-Labs/plant-humanities` repository.
+
+- [https://lab.plant-humanities.org/sunflower](https://lab.plant-humanities.org/sunflower) - Displays the Visual Essay located in the `README.md` file located at the root of the `plant-humanities` repository in the `jstor-labs` Github account.
+- [https://lab.plant-humanities.org/sunflower](https://lab.plant-humanities.org/sunflower) - Displays a non-default Visual Essay from the `plant-humanities` repository in the `jstor-labs` Github account.
