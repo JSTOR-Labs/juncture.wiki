@@ -13,8 +13,5 @@
 
 ## Julia
 
-- [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
-- [Github Tutorials and Reference Documentation](Github-Tutorials)
 - [International Image Interoperability Framework (IIIF)](International-Image-Interoperability-Framework)
-- [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
 - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
