@@ -2,7 +2,7 @@ In addition to providing code for transforming simple text files into interactiv
 
 In this quick start guide we will create a simple website that uses the Github Pages domain.  A custom domain can easily be associated with the site if desired.
 
-There are a couple of methods for creating a Juncture-powered web site.  In this guide we will use the **Fork** method which is the easiest and would suffice for most users.  Other methods are available and are discussed [here](todo).
+There are a couple of methods for creating a Juncture-powered web site.  In this guide we will use the **Fork** method which is the easiest and would suffice for most users.  Other methods are available [[TODO]].
 
 A `fork` is a simply a full copy of a Git (Github) repository, in this instance the [Juncture](https://github.com/JSTOR-Labs/juncture) repository.  The forked repository is an exact copy of the source repository at the time of forking.  
 
