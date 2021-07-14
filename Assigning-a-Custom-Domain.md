@@ -1,0 +1,1 @@
+TODO.  This page will provide references and instructions for assigning a custom domain to a Juncture site.  Since a Juncture site is simply a Github repository with Github Pages enabled, this [document](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site) should be used.
