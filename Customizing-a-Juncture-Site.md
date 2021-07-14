@@ -1,1 +1,1 @@
-TODO
+TODO.  This will be the home for detailed documentation for customizing new Juncture site.  Until this is done refer to the [Juncture Site Quick Start](Juncture-Site-Quick-Start) guide for basic information.
