@@ -21,7 +21,7 @@ An example of the image component below:
 - __description__:  If a label is not provided the attribute is used for the image caption.  Markdown text formatting is supported in the title allowing for italicized and bold text.
 - __attribution__:  An attribution statement to associate with the image.
 - __license__:  Where possible, this should be a Creative Commons license tag or URL.  For example, "CC0", "BY", "BY-SA", https://creativecommons.org/licenses/by/4.0/, etc.  The Creative Commons [Share your work](https://creativecommons.org/share-your-work/) page provides a helpful tool for selecting an appropriate license to use for contributed content.
-- __fit__:  This attribute defines how an image will be scaled or cropped in the image viewer window. Possible values for this attribute are below. _For examples on the different fit options, go to the example essay [here_](https://juncture-digital.org/examples/images/#fit)
+- __fit__:  This attribute defines how an image will be scaled or cropped in the image viewer window. Possible values for this attribute are below. _For examples on the different fit options, go to the example essay_ [**here**](https://juncture-digital.org/examples/images/#fit)
     -  `**contain**`:  The replaced content is scaled to maintain its aspect ratio while fitting within the element's content box
     -  `**cover**`:  (default) The replaced content is sized to maintain its aspect ratio while filling the element's entire content box. The object will be clipped to fit.
 - __rotate__:  
