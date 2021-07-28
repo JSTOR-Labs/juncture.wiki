@@ -1,6 +1,5 @@
 # Text Formatting with Markdown
 
-TODO
 
 # Visual Essay Tags
 
