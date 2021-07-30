@@ -32,6 +32,7 @@
 - [Creating GeoJSON Map Overlays](Creating-GeoJSON-Map-Overlays)
 - [Creating Georeferenced Image Overlays](Creating-Georeferenced-Image-Overlays)
 - [Finding and Using Images](Finding-and-Using-Images)
+- [Thumbnails and Banner Images](thumbnails-and-banners) 
 
 **[Resources and Links](resources)**
 - [Github Tutorials and Reference Documentation](Github-Tutorials)
