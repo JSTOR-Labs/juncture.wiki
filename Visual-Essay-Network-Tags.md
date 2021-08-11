@@ -24,7 +24,7 @@ Below is an example of the D3Plus network component:
 ```
 
 ### Options
-- __url__: url to the input data file
+- __url__: url to the input data file. *required
 
 ### Usage examples
 The data used in this example is defined in a TSV (tab separated values) file that can be seen at [https://github.com/JSTOR-Labs/plant-humanities/blob/master/graphs/medici.tsv](https://github.com/JSTOR-Labs/plant-humanities/blob/master/graphs/medici.tsv).
@@ -52,8 +52,8 @@ Below is an example of the D3Plus ring network component:
 ```
 
 ### Options
-- __url__: url to the input data file
-- __center__: name of central node in network
+- __url__: url to the input data file. *required
+- __center__: name of central node in network. *required
 
 ### Usage examples
 This example uses the same TSV input file used in the simple network example above.
@@ -83,8 +83,8 @@ Below is an example of the Vis.js network component:
 ```
 
 ### Options
-- __url__: url to the input data file
-- __title__: title of network graph
+- __url__: url to the input data file. *required
+- __title__: title of network graph.
 
 ### Usage examples
 The data file used in this example can be viewed at [https://jstor-labs.github.io/plant-humanities/graphs/heliconia-v3.tsv](https://jstor-labs.github.io/plant-humanities/graphs/heliconia-v3.tsv).
