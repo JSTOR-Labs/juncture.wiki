@@ -26,12 +26,13 @@ The two tags in this section, the `ve-config` and `ve-entity` tags, do not direc
 
 The tags in this section are used to declare and configure one or multiple visualizers that are associated with an essay section or paragraph.
 
+- **[Graphic](Visual-Essay-Graphic-Tag)** - The **Graphic** tag (`ve-graphic`) is used to display images that do not require IIIF capabilities, such as GIFs and SVGs.
+- **[IFrame](Visual-Essay-IFrame-Tag)** - The **Iframe** tag (`ve-iframe`) is used to embed any arbitrary web page into the visualization viewer.
 - **[Image](Visual-Essay-Image-Tag)** - The **Image** tag (`ve-image`) is used to display an image file (.jpg or .png) in an [International Image Interoperability Framework (IIIF)](https://iiif.io/) viewer.
+- **[Knightlab Timeline](Visual-Essay-Knightlab-Timeline-Tag)** - The **Knightlab-Timeline** tag (`ve-knightlab-timeline`) displays an interactive timeline visualization developed using [Knight Lab utilizes TimelineJS](https://timeline.knightlab.com](https://timeline.knightlab.com), an open-source tool that enables anyone to build visually rich, interactive timelines.
 - **[Map](Visual-Essay-Map-Tag)** - The **Map** tag (`ve-map`) tag can be used to add an interactive map (using the [Leaflet](https://leafletjs.com/) library) to the essay with multiple options provided for custom overlays, including [GeoJSON](https://en.wikipedia.org/wiki/GeoJSON) feature layers and [georeferenced](https://en.wikipedia.org/wiki/Georeferencing) images.  Map overlays are added using the `ve-map-layer` tag.
 - **[Map Layer](Visual-Essay-Map-Layer-Tag)** - The **Map Layer** tag (`ve-map-layer`) is used to add an overlay (layer) to an interactive map that is added using the `ve-map` tag.
-- **[Plant Specimen](Visual-Essay-Plant-Specimen-Tag)** - The **Plant specimen** tag (`ve-plant-specimen`) is used to display a high resolution image for a plant type specimen retrieved from the [Global Plants](https://https://plants.jstor.org) database.
-- **[Graphic](Visual-Essay-Graphic-Tag)** - The **Graphic** tag (`ve-graphic`) is used to display images that do not require IIIF capabilities, such as GIFs and SVGs.
-- **[Knightlab Timeline](Visual-Essay-Knightlab-Timeline-Tag)** - The **Knightlab-Timeline** tag (`ve-knightlab-timeline`) displays an interactive timeline visualization developed using [Knight Lab utilizes TimelineJS](https://timeline.knightlab.com](https://timeline.knightlab.com), an open-source tool that enables anyone to build visually rich, interactive timelines.
 - **[Network](Visual-Essay-Network-Tags)** - The **Network** tags (`ve-vis-network`, `ve-d3plus-network`, and `ve-d3plus-ring-network`) are used to display interactive network graphs.
+- **[Plant Specimen](Visual-Essay-Plant-Specimen-Tag)** - The **Plant specimen** tag (`ve-plant-specimen`) is used to display a high resolution image for a plant type specimen retrieved from the [Global Plants](https://https://plants.jstor.org) database.
 - **[Table](Visual-Essay-Table-Tag)** - The **Table** tag (`ve-tablulator`) displays tabular data in an interactive component that supports data sorting.  Delimited text files (comma or tab separated values) are used for input.
 - **[Video](Visual-Essay-Video-Tag)** - The **Video** tag (`ve-video`) provides viewing of streaming video from services such as Youtube.
