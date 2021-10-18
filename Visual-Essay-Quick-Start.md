@@ -1,7 +1,5 @@
 In this quick start guide a sample Visual Essay is created in a Github repository.
 
-<kbd><img src="https://juncture-digital.org/videos/Juncture_Github_Quick_start.mp4"></kbd>
-
 [![Juncture Github Quick Start](http://i.imgur.com/7YTMFQp.png)](https://juncture-digital.org/videos/Juncture_Github_Quick_start.mp4 "Little red riding hood - Click to Watch!")
 
 1. Navigate to your [Github account home page](https://github.com).
