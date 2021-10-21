@@ -29,7 +29,8 @@ An example of the image component below:
 - __layers__:  A multi-image viewer mode that superimposes one image over another with an opacity slider.  This mode is activated by including `layers` or `layers="true"` on the first `ve-image` tag when multiple images are associated with an element.
 - __curtain__:  A multi-image viewer mode that overlays one image over another with a curtain slider.  This mode is activated by including `curtain` or `curtain="true"` on the first `ve-image` tag when multiple images are associated with an element.
 - __compare__:  A multi-image viewer mode that simultaneously displays multiple images in the viewer pane.  This mode is activated by including `compare` or `compare="true"` on the first `ve-image` tag when multiple images are associated with an element.
-- __ref__: A reference ID (numerical integers) that is used to identify images when multiple are present in one viewer. This is used when a specific image or specific image and region needs to be shown when specified text is clicked. 
+- __ref__: A reference ID (numerical integers) that is used to identify images when multiple are present in one viewer. This is used when a specific image or specific image and region needs to be shown when specified text is clicked.
+- __seq__: The `seq` attribute can be used to select a specific image in a manifest if there is more than one image, such as in a book manifest. This attribute accepts the sequence or page number of the desired image.
 
 ### Interactions
 
