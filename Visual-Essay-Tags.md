@@ -36,3 +36,6 @@ The tags in this section are used to declare and configure one or multiple visua
 - **[Plant Specimen](Visual-Essay-Plant-Specimen-Tag)** - The **Plant specimen** tag (`ve-plant-specimen`) is used to display a high resolution image for a plant type specimen retrieved from the [Global Plants](https://https://plants.jstor.org) database.
 - **[Table](Visual-Essay-Table-Tag)** - The **Table** tag (`ve-tablulator`) displays tabular data in an interactive component that supports data sorting.  Delimited text files (comma or tab separated values) are used for input.
 - **[Video](Visual-Essay-Video-Tag)** - The **Video** tag (`ve-video`) provides viewing of streaming video from services such as Youtube.
+
+## Examples
+For live examples of each tag in use in a visual essay, visit the examples page: [https://juncture-digital.org/examples/](https://juncture-digital.org/examples/)
