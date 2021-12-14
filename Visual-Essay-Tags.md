@@ -26,7 +26,7 @@ The two tags in this section, the `ve-config` and `ve-entity` tags, do not direc
 
 The tags in this section are used to declare and configure one or multiple visualizers that are associated with an essay section or paragraph.
 
-- **[Graphic](Visual-Essay-Graphic-Tag)** - The **Graphic** tag (`ve-graphic`) is used to display images that do not require IIIF capabilities, such as GIFs and SVGs.
+- **[Graphic](Visual-Essay-Graphic-Tag)** - The **Graphic** tag (`ve-graphic`) is used to display images that do not require IIIF capabilities, such as JPG and PNG files, as well as GIFs and SVG.
 - **[IFrame](Visual-Essay-IFrame-Tag)** - The **Iframe** tag (`ve-iframe`) is used to embed any arbitrary web page into the visualization viewer.
 - **[Image](Visual-Essay-Image-Tag)** - The **Image** tag (`ve-image`) is used to display an image file (.jpg or .png) in an [International Image Interoperability Framework (IIIF)](https://iiif.io/) viewer.
 - **[Knightlab Timeline](Visual-Essay-Knightlab-Timeline-Tag)** - The **Knightlab-Timeline** tag (`ve-knightlab-timeline`) displays an interactive timeline visualization developed using [Knight Lab utilizes TimelineJS](https://timeline.knightlab.com](https://timeline.knightlab.com), an open-source tool that enables anyone to build visually rich, interactive timelines.
