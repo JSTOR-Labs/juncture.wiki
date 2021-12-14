@@ -1,4 +1,4 @@
-The Graphic viewer is used to display images, GIFs, and SVGs. This component is used to display graphics that do not require IIIF capabilites. 
+The Graphic viewer is used to display plain images, GIFs, and SVGs. This component is used to display graphics that do not require IIIF capabilites. 
 
 Below is an example of the graphic component:
 
