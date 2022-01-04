@@ -1,12 +1,20 @@
 This page provides instructions for updating the software for a Juncture site.
 
 ## When the Juncture site was created using the fork method
-First, add the original repository as the remote source you want to update from. To do this, run the following command in your workspace:
+First, add the original repository as the remote source you want to update from. Then, fetch the changes into your forked repository. To do this, run the following commands in your workspace:
 ```html
-git remote add upstream https://github.com/OWNER/REPOSITORY.git
-```
+# add the original repository as remote repository called "upstream"
+git remote add upstream https://github.com/JSTOR-Labs/juncture.git
 
-TODO (describe how to use `Fetch upstream` from the Github site)
+# fetch all changes from the upstream repository
+git fetch upstream
+
+# switch to the master branch of your fork
+git checkout master
+
+# merge changes from the upstream repository into your fork
+git merge upstream/master
+```
 
 ## When the Juncture site was created using the template method
 
