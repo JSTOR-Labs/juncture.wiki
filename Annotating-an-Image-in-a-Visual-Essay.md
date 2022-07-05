@@ -8,6 +8,8 @@ The annotation tool is used to add, delete, edit and reorder annotations for III
 To access the annotation tool, the user must be logged into Github using the Login option found in the navigation panel in the top left corner.
 
 Once logged in, the button to add or edit annotations should show up upon hover over a IIIF image. Below is an image of the button highlighted in green.
+
+
 <img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/annotation-tool.png" height="400">
 
 
