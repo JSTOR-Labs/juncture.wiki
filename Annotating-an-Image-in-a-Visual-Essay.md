@@ -10,7 +10,7 @@ To access the annotation tool, the user must be logged into Github using the Log
 Once logged in, the button to add or edit annotations should show up upon hover over a IIIF image. Below is an image of the button highlighted in green.
 
 
-<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/annotation-tool.png" height="400">
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/annotation-tool.png" height="300">
 
 
 ## Using the tool
@@ -20,5 +20,5 @@ Doing so will create an editing dialog box as shown below. This is where you add
 
 To edit or remove existing annotations, click on the annotation in the image and the same dialog box will show.
 
-<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/annotation-edit.png" height="400">
+<img src="https://github.com/JSTOR-Labs/juncture-digital/blob/main/images/annotation-edit.png" height="600">
 
