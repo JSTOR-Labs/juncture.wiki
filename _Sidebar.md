@@ -11,7 +11,7 @@
 - [Anatomy of a Visual Essay](Anatomy-of-a-Visual-Essay)
 - [Markdown Primer](Markdown-Primer)
 - [Visual Essay Tags](visual-essay-tags)
-- [Image Annotations](visual-essay-annotations)
+- [Image Annotations](Annotating-an-Image-in-a-Visual-Essay)
 
 **[Information for Site Owners/Administrators](juncture-for-site-administrators)**
 - [Creating a new Juncture site](Creating-a-new-Juncture-Site)
