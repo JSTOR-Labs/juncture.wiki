@@ -1,1 +1,3 @@
-TODO.  This will be the home for detailed documentation for customizing new Juncture site.  Until this is done refer to the [Juncture Site Quick Start](Juncture-Site-Quick-Start) guide for basic information.
+# Custom CSS
+
+You can add your own CSS to override the default theme in Juncture. To do this, add a `custom.css` file in the root directory of the project repository. This will override the `main.css` file and show your custom style elements.
