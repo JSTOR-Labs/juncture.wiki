@@ -1,6 +1,7 @@
 In this quick start guide, a sample Visual Essay is created in a Github repository.
 
-[![Juncture Github Quick Start](https://raw.githubusercontent.com/jstor-labs/juncture-digital/main/images/Juncture_Github_Quick_Start.jpg)](https://raw.githubusercontent.com/jstor-labs/juncture-digital/main/videos/Juncture_Github_Quick_start.mp4 "Juncture Github Quick Start - Click to Watch!")
+[![Juncture Github Quick Start](https://raw.githubusercontent.com/jstor-labs/juncture-digital/main/images/Juncture_Github_Quick_Start.jpg)](https://user-images.githubusercontent.com/545376/229894877-c4884400-9ebf-4cdc-81e2-a553bbccd251.mp4
+ "Juncture Github Quick Start - Click to Watch!")
 
 1. Navigate to your [Github account home page](https://github.com).
 2. Create a new repository (select **Add a README file** option).
