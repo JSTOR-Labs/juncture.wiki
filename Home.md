@@ -23,7 +23,7 @@ Additional information can be found on the [Juncture Discussions](https://github
 - [Visual Essay Tags](visual-essay-tags)
 - [Linking Data](Linking-Data)
 - [Sample Visual Essay](Sample-Visual-Essay)
-- [Visual Essay Tag Examples](https://juncture-digital.org/examples/)
+- [Visual Essay Tag Examples](https://www.juncture-digital.org/JSTOR-Labs/juncture-digital/examples/)
 
 
 **[Information for Site Owners/Administrators](juncture-for-site-administrators)**
